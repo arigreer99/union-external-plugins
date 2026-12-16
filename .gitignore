@@ -1,0 +1,5 @@
+# pipeline-capture run artifacts (private deal data; never commit)
+pipeline.csv
+pipeline_state.json
+pipeline_run_log.md
+_pipeline_state/
